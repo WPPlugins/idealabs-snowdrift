@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: idealabs-snowdrift\n"
+"Language: \n"
+
+msgid "Idealabs Snowdrift"
+msgstr ""
+
+msgid "Light snow that falls and slowly piles up on your headings, menu, images and buttons. Lightweight and never gets in the way of browsing."
+msgstr ""
+
+msgid "Idealabs"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Turned off"
+msgstr ""
+
+msgid "Not shown on the site."
+msgstr ""
+
+msgid "Test mode"
+msgstr ""
+
+msgid "Only administrators who are logged in can see it, whatever the dates."
+msgstr ""
+
+msgid "Live for everyone"
+msgstr ""
+
+msgid "Until %s."
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "It will show from %1$s to %2$s."
+msgstr ""
+
+msgid "View site"
+msgstr ""
+
+msgid "Christmas effects turned on"
+msgstr ""
+
+msgid "Test mode: only logged-in administrators see it (ignores the dates)"
+msgstr ""
+
+msgid "Panel language"
+msgstr ""
+
+msgid "Same as WordPress"
+msgstr ""
+
+msgid "Dates"
+msgstr ""
+
+msgid "They repeat every year. It also works when the end date falls in the next year (for example, December to January)."
+msgstr ""
+
+msgid "Turns on"
+msgstr ""
+
+msgid "Turns off"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Light snowfall with a low build-up on headings, menu, images and buttons."
+msgstr ""
+
+msgid "Want more Christmas?"
+msgstr ""
+
+msgid "Idealabs Snowdrift Pro adds:"
+msgstr ""
+
+msgid "Little, medium or lots of snow, and how much it piles up"
+msgstr ""
+
+msgid "A Santa hat on your logo, with a live preview to place it"
+msgstr ""
+
+msgid "A string of blinking lights across the top of the page"
+msgstr ""
+
+msgid "A little tree with presents on the footer"
+msgstr ""
+
+msgid "A little snowplow tractor that clears the snow along the bottom of the screen"
+msgstr ""
+
+msgid "Choose where snow piles up, and more settings"
+msgstr ""
+
+msgid "Get Pro"
+msgstr ""
+
+msgid "USD 2.90 a year · 1 website"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "January"
+msgstr ""
+
+msgid "February"
+msgstr ""
+
+msgid "March"
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
+msgid "June"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "August"
+msgstr ""
+
+msgid "September"
+msgstr ""
+
+msgid "October"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
+msgid "December"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Day"
+msgstr ""
+
+msgid "%1$s %2$d"
+msgstr ""
